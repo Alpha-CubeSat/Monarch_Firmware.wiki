@@ -6,12 +6,12 @@
 + maximum RF power would be 14
 
 # Bugs
-## can't print out or only print out part in ccs
+## Error :can't print out or only print out part in ccs
 ### solved : use fflush(stdout) 
 printf("start sending data...");
 // fflush(stdout);
 
-## error connecting to the target launchpad
+## Error: connecting to the target launchpad
 ### debug
 first try to reset the launchpad
 second try to remove chipsat and plug all jumpers  (test launchpad)
