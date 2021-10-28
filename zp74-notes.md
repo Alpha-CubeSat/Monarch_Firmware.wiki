@@ -22,7 +22,7 @@ chipsat problem
 ## Error: (Error -1170 @ 0x0) Unable to access the DAP. Trouble Halting Target CPU: (Error -2064 @ 0x0) Unable to read device status
 ### solved
 
-## hunter's code, bug "unistd.c" and about "sprite.out" not built
+## Error :, bug "unistd.c" and about "sprite.out" not built (hunter's code)
 ### solved
 first: in the project property, select build/ARM compiler/Include options
 change "${COM_TI_SIMPLELINK_CC13X0_SDK_INSTALL_DIR}/kernel/tirtos/packages/ti/sysbios/posix"
