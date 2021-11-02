@@ -6,8 +6,14 @@
 + maximum RF power would be 14
 
 # Bugs
+## Error: unable to access DAP
+## debug
+see the RF command status 
+## reason 
+RF command skipped 
+
 ## Error :can't print out or only print out part in ccs
-### solved : use fflush(stdout) 
+### solved : go into debug mode and use printf
 printf("start sending data...");
 // fflush(stdout);
 
@@ -25,12 +31,12 @@ chipsat problem
 ## Error :, bug "unistd.c" and about "sprite.out" not built (hunter's code)
 ### solved
 first: in the project property, select build/ARM compiler/Include options
-change "${COM_TI_SIMPLELINK_CC13X0_SDK_INSTALL_DIR}/kernel/tirtos/packages/ti/sysbios/posix"
+change "${COM_TI_SIMPLELINK_CC13X0_SDK_INSTALL_DIR}/kernel/tirtos/packages/ti/sysbios/posix"  
 to
-"${COM_TI_SIMPLELINK_CC13X0_SDK_INSTALL_DIR}/source/ti/posix/ccs"
+"${COM_TI_SIMPLELINK_CC13X0_SDK_INSTALL_DIR}/source/ti/posix/ccs"  
 
 second : see the new errors, there are several messages like 
- "/home/phoenix/ti/simplelink_cc13x0_sdk_2_30_00_20/source/ti/drivers/pdm/lib/pdm_cc13x0.aem3" null: cannot find file 
-in the project property, select build/ARM Linker/File Search Path
+ "/home/phoenix/ti/simplelink_cc13x0_sdk_2_30_00_20/source/ti/drivers/pdm/lib/pdm_cc13x0.aem3" null: cannot find file   
+in the project property, select build/ARM Linker/File Search Path  
 delete all library files corresponding to the not found errors
 
