@@ -6,6 +6,9 @@
 + maximum RF power would be 14
 
 # Bugs
+## Description : succeed sending and decoding in debug mode, but lost packet in normal mode
+## 
+
 ## Error: unable to access DAP
 ## debug
 see the RF command status 
