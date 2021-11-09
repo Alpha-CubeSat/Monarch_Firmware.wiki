@@ -7,12 +7,14 @@
 
 # Bugs
 ## Description : succeed sending and decoding in debug mode, but lost packet in normal mode
-## 
+### Discuss
+https://e2e.ti.com/support/wireless-connectivity/sub-1-ghz-group/sub-1-ghz/f/sub-1-ghz-forum/1050936/cc1310-packet-loss-when-directly-executing-the-program-in-flash-it-disappeared-when-we-run-in-debug-mode/3888162#3888162
+### 
 
 ## Error: unable to access DAP
-## debug
+### debug
 see the RF command status 
-## reason 
+### reason 
 RF command skipped 
 
 ## Error :can't print out or only print out part in ccs
