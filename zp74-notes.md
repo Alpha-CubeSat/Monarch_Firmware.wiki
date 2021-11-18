@@ -21,7 +21,9 @@ https://e2e.ti.com/support/wireless-connectivity/sub-1-ghz-group/sub-1-ghz/f/sub
 ### debug
 see the RF command status 
 ### reason 
-RF command skipped 
+RF command skipped ? 
+### solved
+clear watchdog ?
 
 ## Error :can't print out or only print out part in ccs
 ### solved : go into debug mode and use printf
