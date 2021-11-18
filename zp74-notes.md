@@ -5,6 +5,10 @@
 + supercap is used to power up 
 + maximum RF power would be 14
 
+<style>H1{color:Blue;}</style>
+<style>H2{color:DarkOrange;}</style>
+<style>p{color:Black;}</style>
+
 # Bugs
 ## Description : succeed sending and decoding in debug mode, but lost packet in normal mode
 ### Discuss
