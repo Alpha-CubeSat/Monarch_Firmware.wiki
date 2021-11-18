@@ -9,7 +9,12 @@
 ## Description : succeed sending and decoding in debug mode, but lost packet in normal mode
 ### Discuss
 https://e2e.ti.com/support/wireless-connectivity/sub-1-ghz-group/sub-1-ghz/f/sub-1-ghz-forum/1050936/cc1310-packet-loss-when-directly-executing-the-program-in-flash-it-disappeared-when-we-run-in-debug-mode/3888162#3888162
-### 
+### tried methods
++ remove command chain and use delay (not worked)
++ try TRIG_NOW for command trigger mode (not worked)
++ try with different delays between commands(not worked)
++ reduce the sending data at a time (work, but can not be presented as a final solution)
++ 
 
 ## Error: unable to access DAP
 ### debug
