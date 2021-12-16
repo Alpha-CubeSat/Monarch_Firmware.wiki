@@ -37,7 +37,7 @@ first try to reset the launchpad
 second try to remove chipsat and plug all jumpers  (test launchpad)
 if second works, it is the chipsat problem
 ### solved
-chipsat problem
+hardware problem
 
 ## Error: (Error -1170 @ 0x0) Unable to access the DAP. Trouble Halting Target CPU: (Error -2064 @ 0x0) Unable to read device status
 ### solved
