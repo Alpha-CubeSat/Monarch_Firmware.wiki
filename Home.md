@@ -6,6 +6,8 @@ Welcome to the Monarch_Firmware wiki!
 
 ## Compile
 
+# Communication Specification
+
 # Principle
 
 # Design
